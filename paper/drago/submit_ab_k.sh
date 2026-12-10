@@ -1,15 +1,12 @@
 #!/bin/bash
-# Slurm job for Drago: runs the sweeps from the project root.
-#   sbatch drago/submit_ab_k.sh
-# Comment out the commands you do not need.
 #SBATCH --job-name=protocell_sweep
 #SBATCH --output=logs/protocell_%j.out
 #SBATCH --error=logs/protocell_%j.err
 #SBATCH --ntasks=1
-#SBATCH --cpus-per-task=32          # Cores on a single Drago node
+#SBATCH --cpus-per-task=32
 #SBATCH --mem=16G
 #SBATCH --time=24:00:00
-# #SBATCH --partition=generic       # Uncomment/adjust if Drago requires a partition
+#SBATCH --partition=generic
 
 mkdir -p logs
 
