@@ -30,9 +30,5 @@ python -u drago/catalyst_sweep.py --k2 1.0   --reps 10 --iters 1000000
 python -u drago/catalyst_sweep.py --k2 100.0 --reps 10 --iters 1000000
 python -u drago/catalyst_sweep.py --k2 0.01  --reps 10 --iters 1000000
 
-# 3. Intermediate vs third-order model: deterministic heatmap (minutes)
-python -u drago/third_order_heatmap.py --method ode --n-K 25 --n-k3 31 --trynum _ode
-# Stochastic version (about 1 h on 32 cores with the default 13x16 grid):
-# python -u drago/third_order_heatmap.py --method gillespie --reps 10 --iters 1000000 --trynum _gillespie
 
 echo "All simulations completed!"
